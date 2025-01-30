@@ -13,7 +13,7 @@
         <li><b>Albino Parents:</b> 100% chance for Albino offspring</li>
       </ul>
       <h2>Home Mechanic</h2>
-      <p>Beavers save a nearby <b>pile of sticks</b> block as their home position. They will stay within a <b>16-block radius</b> around this home. If a beaver goes <b>1-10 blocks beyond</b> this radius, it will actively try to return. If it goes beyond <b>26 blocks</b> form its home position, it will reset its home position and wander randomly until it finds a new pile of sticks block.</p>
+      <p>Beavers save a nearby <b>pile of sticks</b> block as their home position. They will stay within a <b>16-block radius</b> around this home. If a beaver goes <b>1-10 blocks beyond</b> this radius, it will actively try to return. If it goes beyond <b>26 blocks</b> from its home position, it will reset its home position and wander randomly until it finds a new pile of sticks block.</p>
       <h2>Log Stripping</h2>
       <p>Beavers will randomly strip logs they can reach. This will drop <b>1-2 Bark</b> and has a <b>20%</b> chance to drop <b>1 Sawdust</b>.</p>
     </td>
