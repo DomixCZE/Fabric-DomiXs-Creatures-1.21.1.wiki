@@ -1,7 +1,7 @@
 <table style="width:100%;">
   <tr>
     <td style="vertical-align: top;">
-      <h2>Beaver 🦫</h2>
+      <h2>Beaver</h2>
       <p>Beavers are <b>passive</b> entities that spawn with the <b>Beaver House</b> structure in the <b>Forest</b> biome (3 beavers per 1 beaver house).</p>
       <h2>Breeding</h2>
       <p>Beavers can be bred with a <b>water lily</b> that is dropped when breaking a naturally generated <b>pile of sticks</b> block.</p>
