@@ -20,7 +20,7 @@
       <p>Baby crocodiles always have a 5% chance to be albino.</p>
     </td>
     <td style="width: 300px; vertical-align: top; padding-left: 20px;">
-      <img src="/* Add your image URL here */" width="600" style="display: block; margin: 0 auto;">
+      <img src="https://github.com/user-attachments/assets/9d6f6b26-a0e5-4185-b976-50d24e7cd754" width="1000" style="display: block; margin: 0 auto;">
       <hr style="margin-top: 10px;">
       <div style="text-align: center;"><b>Health:</b> 30 <b>(</b> 15 ❤️ <b>)</b></div>
       <div style="text-align: center; margin-top: 10px;"><b>Drops:</b> Crocodile Tooth</div> 
