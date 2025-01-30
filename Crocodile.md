@@ -1,0 +1,22 @@
+<table style="width:100%;">
+  <tr>
+    <td style="vertical-align: top;">
+      <h2>Crocodile</h2>
+      <p>Crocodiles are <b>Hostile</b> creatures that spawn in the <b>Mangrove Swamp</b> biome.</p>
+      <p>They <b>cannot be tamed</b>, but they will <b>ignore the player</b> if the player is <b>sneaking</b>.</p>
+      <h2>Breeding</h2>
+      <p>Crocodiles can be bred using <b>Porkchop</b> or <b>Beef</b>. When bred, one of the crocodiles will lay <b>1-3 eggs</b>. Eggs can only be laid on these blocks: <b>clay</b>, <b>moss</b>, <b>mud</b>, <b>grass</b>.</p>
+      <h2>Overgrown Crocodiles</h2>
+      <p>If a crocodile spends <b>1000-1200 ticks</b> (approximately 17-20 seconds) in water, it will become <b>overgrown</b>. Overgrown crocodiles can be <b>sheared</b>. This will drop <b>1-5 Moss Carpets</b> and has a <b>50%</b> chance to drop <b>1-3 Crocodile Scales</b>.  If the player shears an overgrown <b>Albino Crocodile</b>, it has a <b>50%</b> chance to drop <b>1-3 Albino Crocodile Scales</b>. Acquiring the Albino Scale will cause the player to unlock the <b>Ghost of the Swamp</b> advancement.</p>
+      <h2>Drops and Crafting</h2>
+      <p>When a crocodile is killed, it will drop its <b>tooth</b>. Two teeth can be combined with <b>1 Leather</b> to make the <b>Adventurer's Hat</b> (cosmetic).</p>
+      <img src="/* Add your crafting image URL here */" width="200" style="display: block; margin: 10px auto;">
+    </td>
+    <td style="width: 300px; vertical-align: top; padding-left: 20px;">
+      <img src="/* Add your image URL here */" width="600" style="display: block; margin: 0 auto;">
+      <hr style="margin-top: 10px;">
+      <div style="text-align: center;"><b>Health:</b> 30 <b>(</b> 15 ❤️ <b>)</b></div>
+      <div style="text-align: center; margin-top: 10px;"><b>Drops:</b> Crocodile Tooth</div>
+    </td>
+  </tr>
+</table>
