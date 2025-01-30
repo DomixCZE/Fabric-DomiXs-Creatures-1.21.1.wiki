@@ -1,7 +1,7 @@
 <table style="width:100%;">
   <tr>
     <td style="vertical-align: top;">
-      <h2>Whale🐋</h2>
+      <h2>Whale</h2>
       <p>Whales are passive creatures that spawn in the <b>Deep Cold Ocean</b> biome.</p>
       <h2>Barnacles</h2>
       <p>Barnacles will grow on Whales over time. These can be <b>sheared off</b> and used as decoration. When placed on any type of <b>log</b>, a Barnacle will gradually grow, reaching a maximum of <b>four</b> Barnacles per block. This growth can be stopped by <b>shearing</b> the Barnacle block.</p>
