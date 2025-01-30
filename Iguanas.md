@@ -3,7 +3,7 @@
     <td style="vertical-align: top;">
       <h2>Iguanas</h2>
       <p>Iguanas are passive creatures that spawn in the <b>Jungle</b> biome.</p>
-      <h2>Variants and Spawn Chances</h2>
+      <h2>Variants</h2>
       <ul>
       <p>Spawn Chances</p>
         <li><b>Green:</b> 69%</li>
