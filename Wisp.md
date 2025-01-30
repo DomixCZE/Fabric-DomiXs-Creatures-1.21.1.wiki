@@ -9,7 +9,7 @@
       <p>When tamed, the wisp can be <b>equipped with the skull</b>. This will cause the wisp to attack the owner's targets. The skull can be taken off again either by <b>hitting the wisp</b> or by <b>shift+right click</b>.</p>
     </td>
     <td style="width: 300px; vertical-align: top; padding-left: 20px;">
-      <img src="https://github.com/user-attachments/assets/0ac7a4c0-3422-4ac7-b6ad-49f826d98910" width="230" style="display: block; margin: 0 auto;">
+      <img src="https://github.com/user-attachments/assets/0ac7a4c0-3422-4ac7-b6ad-49f826d98910" width="250" style="display: block; margin: 0 auto;">
       <hr style="margin-top: 10px;">
       <div style="text-align: center;"><b>Health:</b> 20 <b>(</b> 10 ❤️ <b>)</b></div>
     </td>
