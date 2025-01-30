@@ -5,12 +5,13 @@
       <p>Iguanas are passive creatures that spawn in the <b>Jungle</b> biome.</p>
       <h2>Variants and Spawn Chances</h2>
       <ul>
+      <p>Spawn Chances</p>
         <li><b>Green:</b> 69%</li>
         <li><b>Blue:</b> 25%</li>
         <li><b>Black:</b> 5%</li>
         <li><b>White:</b> 1%</li>
       </ul>
-      <p>When breeding, the baby will inherit a variant from one of its parents. If both parents are the same, the baby is guaranteed to be the same variant.</p>
+      <p>The baby will inherit a variant from one of its parents. If both parents are the same, the baby is guaranteed to be the same variant.</p>
     </td>
     <td style="width: 300px; vertical-align: top; padding-left: 20px;">
       <img src="https://github.com/user-attachments/assets/edc7ed67-4e0e-4a7a-9e40-3338b5a0719c" width="600" style="display: block; margin: 0 auto;">
