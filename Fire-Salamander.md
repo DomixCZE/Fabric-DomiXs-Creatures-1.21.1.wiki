@@ -12,7 +12,7 @@
     <td style="width: 300px; vertical-align: top; padding-left: 20px;">
       <img src="https://github.com/user-attachments/assets/29fd03b6-4a98-4101-8b4e-2d57664f7b82" width="600" style="display: block; margin: 0 auto;">
       <hr style="margin-top: 10px;">
-      <div style="text-align: center;"><b>Health:</b> </div>
+      <div style="text-align: center;"><b>Health:</b> 20 <b>(</b> 10 ❤️ <b>)</b> </div>
     </td>
   </tr>
 </table>
