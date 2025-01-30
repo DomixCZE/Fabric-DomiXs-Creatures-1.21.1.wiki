@@ -13,7 +13,7 @@
       <img src="https://github.com/user-attachments/assets/29fd03b6-4a98-4101-8b4e-2d57664f7b82" width="600" style="display: block; margin: 0 auto;">
       <hr style="margin-top: 10px;">
       <div style="text-align: center;"><b>Health:</b> 20 <b>(</b> 10 ❤️ <b>)</b></div>
-      <div style="text-align: center; margin-top: 10px;"><b>Drops:</b> Fire Salamander Scales</div> 
+      <div style="text-align: center; margin-top: 10px;"><b>Drops:</b> 0-2 Fire Salamander Scales</div> 
     </td>
   </tr>
 </table>
