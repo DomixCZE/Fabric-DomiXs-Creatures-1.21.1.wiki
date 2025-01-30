@@ -18,7 +18,7 @@
       <p>Beavers will randomly strip logs they can reach. This will drop <b>1-2 Bark</b> and has a <b>20%</b> chance to drop <b>1 Sawdust</b>.</p>
     </td>
     <td style="width: 300px; vertical-align: top; padding-left: 20px;">
-      <img src="/* Add your image URL here */" width="600" style="display: block; margin: 0 auto;">
+      <img src="https://github.com/user-attachments/assets/bd4c3c5d-6585-4c31-ba75-4391109b98b5" width="600" style="display: block; margin: 0 auto;">
       <hr style="margin-top: 10px;">
       <div style="text-align: center;"><b>Health:</b> 15 <b>(</b>7.5 ❤️<b>)</b></div>
     </td>
