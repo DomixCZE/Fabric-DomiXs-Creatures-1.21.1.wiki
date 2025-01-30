@@ -1,7 +1,7 @@
 <table style="width:100%;">
   <tr>
     <td style="vertical-align: top;">
-      <h1>Fire Salamander 🔥</h1>
+      <h1>Fire Salamander</h1>
       <p>Fire Salamanders are <b>Tameable</b> <b>Hostile</b> creatures that spawn in the <b>Basalt Deltas</b> biome.</p>
       <p>When attacked by the salamander, the target will be <b>set on fire</b>.</p>
       <h2>Taming Strategy</h2>
