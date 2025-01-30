@@ -4,8 +4,8 @@
       <h2>Iguanas</h2>
       <p>Iguanas are passive creatures that spawn in the <b>Jungle</b> biome.</p>
       <h2>Variants</h2>
+      <h4>Spawn Chances</h4>
       <ul>
-      <p>Spawn Chances</p>
         <li><b>Green:</b> 69%</li>
         <li><b>Blue:</b> 25%</li>
         <li><b>Black:</b> 5%</li>
