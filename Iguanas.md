@@ -1,7 +1,7 @@
 <table style="width:100%;">
   <tr>
     <td style="vertical-align: top;">
-      <h1>Iguanas 🦎</h1>
+      <h2>Iguanas 🦎</h2>
       <p>Iguanas are passive creatures that spawn in the <b>Jungle</b> biome.</p>
       <h2>Variants and Spawn Chances</h2>
       <ul>
