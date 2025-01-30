@@ -1,7 +1,7 @@
 <table style="width:100%;">
   <tr>
     <td style="vertical-align: top;">
-      <h2>Wisp 👻</h2>
+      <h2>Wisp</h2>
       <p>Wisps are <b>Tameable</b>, <b>Hostile</b> creatures that spawn in the <b>Soul Sand Valley</b> biome.</p>
       <p>When the wisp is hit, it will <b>knock off the skull</b> it's wearing. This will cause the wisp to be <b>passive</b> and <b>tameable</b> using <b>bones</b>.</p>
       <h2>Taming Strategy</h2>
