@@ -4,6 +4,6 @@
 
 
 ***
-**Domix's Creatures** is a mod that adds **7** new mobs. These range anywhere from real world animals to fully fantasy creatures. Most of the mobs have unique abilities or drops. The mod also adds **2** structures **(Spectral Tree, Beaver House)** and a few items mostly related to the creatures.
+**Domix's Creatures** is a mod that adds **10** new mobs. These range anywhere from real world animals to fully fantasy creatures. Most of the mobs have unique abilities or drops. The mod also adds **2** structures **(Spectral Tree, Beaver House)** and a few items mostly related to the creatures.
 
 _The mod is currently in early development and many more features are planned for the future._
