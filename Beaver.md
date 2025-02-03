@@ -5,7 +5,7 @@
       <p>Beavers are <b>passive</b> entities that spawn with the <b>Beaver House</b> structure in the <b>Forest</b> biome (3 beavers per 1 beaver house).</p>
       <h2>Breeding</h2>
       <p>Beavers can be bred with a <b>water lily</b> that is dropped when breaking a naturally generated <b>pile of sticks</b> block.</p>
-      <h2>Variants and Spawn Chances</h2>
+      <h2>Variants</h2>
       <p>The only way to get an Albino Beaver is by breeding.</p>
       <ul>
         <li><b>Brown Parents:</b> 1% chance for Albino offspring</li>
