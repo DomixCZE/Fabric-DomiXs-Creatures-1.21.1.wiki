@@ -25,7 +25,7 @@
     <td style="width: 300px; vertical-align: top; padding-left: 20px;">
       <img src="https://github.com/user-attachments/assets/6989a426-931c-435c-b205-7ad2c2b6755c" alt="Tiger" style="display: block; margin: 0 auto;">
       <hr style="margin-top: 10px;">
-      <div style="text-align: center;"><b>Health:</b> 30 (15 ❤️)</div>
+      <div style="text-align: center;"><b>Health:</b> 30 <b>(</b>15 ❤️<b>)</b></div>
     </td>
   </tr>
 </table>
