@@ -15,6 +15,7 @@
         <li><b>Small:</b> 5%</li>
       </ul>
       <p>Same chances apply when a baby deer grows up.</p>
+<img src="https://github.com/user-attachments/assets/d32eeec6-2355-4204-b4b0-2a2e07199dba" width="200" style="display: block; margin: 10px auto;">
       <h2>Variants</h2>
       <h4>Spawn Chances</h4>
       <ul>
