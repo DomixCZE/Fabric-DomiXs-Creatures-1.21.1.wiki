@@ -12,7 +12,7 @@
       <p>Spectral Bat Ears can be used to make a <b>Potion of Echolocation</b> (Awkward Potion + Spectral Bat Ear). The potion causes entities within a <b>25-block radius</b> to have the <b>Glowing</b> effect, allowing the player to see them through walls for the duration of the effect.</p>
     </td>
     <td style="width: 300px; vertical-align: top; padding-left: 20px;">
-      <img src="https://github.com/user-attachments/assets/88b6ca61-1d70-483a-bcb6-777550ae8917" width="600" style="display: block; margin: 0 auto;">
+      <img src="https://github.com/user-attachments/assets/88b6ca61-1d70-483a-bcb6-777550ae8917" width="800" style="display: block; margin: 0 auto;">
       <hr style="margin-top: 10px;">
       <div style="text-align: center;"><b>Health:</b> 15 <b>(</b>7.5 ❤️<b>)</b></div>
       <div style="text-align: center; margin-top: 10px;"><b>Drops:</b> 1-2 Spectral Bat Wings, 0-2 Spectral Bat Ears</div> 
