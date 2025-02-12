@@ -5,7 +5,7 @@
       <p>Fire Salamanders are <b>Tameable</b> <b>Hostile</b> creatures that spawn in the <b>Basalt Deltas</b> biome.</p>
       <p>When attacked by the salamander, the target will be <b>set on fire</b>.</p>
       <h2>Taming Strategy</h2>
-      <p>To tame the Fire Salamander, the player has to take the salamander into the <b>Overworld</b> and <b>submerge it in water</b>. This will cause the salamander to turn into an <b>Obsidian</b> variant, which will make it <b>passive</b> and <b>tameable</b> using <b>magma cream</b>.</p>
+      <p>To tame the Fire Salamander, the player has to take the salamander into the <b>Overworld</b> and <b>submerge it in water (or let it touch rain)</b>. This will cause the salamander to turn into an <b>Obsidian</b> variant, which will make it <b>passive</b> and <b>tameable</b> using <b>magma cream</b>.</p>
       <p>When tamed, the Fire Salamander can be commanded to <b>sit</b> using a <b>blaze rod</b>.</p>
       <p>If you feed the tamed salamander a <b>smeltable item</b> <i>(blast furnace recipes)</i>, it will <b>smelt it</b> after <b>300 ticks</b> (<b>15 seconds</b>).</p>
     </td>
