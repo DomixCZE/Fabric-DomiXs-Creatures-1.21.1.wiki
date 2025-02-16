@@ -3,8 +3,8 @@
     <td style="vertical-align: top;">
       <h2>Wisp</h2>
       <p>Wisps are <b>Tameable</b>, <b>Hostile</b> creatures that spawn in the <b>Soul Sand Valley</b> biome.</p>
-      <p>When the wisp is hit, it will <b>knock off the skull</b> it's wearing. This will cause the wisp to be <b>passive</b> and <b>tameable</b> using <b>bones</b>.</p>
       <h2>Taming Strategy</h2>
+<p>When the wisp is hit, it will <b>knock off the skull</b> it's wearing. This will cause the wisp to be <b>passive</b> and <b>tameable</b> using <b>bones</b>.</p>
       <p>Tamed wisps can be commanded to <b>sit</b> using a <b>skull wand</b>. The <b>Skull Wand</b> can be crafted using the wisp's skull and two sticks.</p>
       <p>When tamed, the wisp can be <b>equipped with the skull</b>. This will cause the wisp to attack the owner's targets. The skull can be taken off again either by <b>hitting the wisp</b> or by <b>shift+right click</b>.</p>
     </td>
