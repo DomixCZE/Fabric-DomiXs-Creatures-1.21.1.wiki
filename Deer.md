@@ -4,18 +4,14 @@
       <h2>Deer</h2>
       <p>Deer are <b>Passive Entities</b> that spawn in the <b>Taiga Biome</b>.</p>
       <p>Deer will flee from nearby players, wolves, polar bears and tigers.</p>
-      <h2>Breeding</h2>
-      <p>Deer can be bred using <b>Wheat</b>. They can only breed if one has antlers and the other does not.</p>
       <h2>Antlers</h2>
       <p>There are three sizes of antlers: <b>Small, Medium, and Large</b>. If a deer is killed, it will drop 2 antlers of the corresponding size. 2 antlers of the same size can be combined with 1 Leather to craft wearable antlers.</p>
       <ul>
-        <li><b>None:</b> 95%</li>
-        <li><b>Small:</b> 5%</li>
-        <li><b>None:</b> 95%</li>
-        <li><b>Small:</b> 5%</li>
+        <li><b>None:</b> 65%</li>
+        <li><b>Small:</b> 20%</li>
+        <li><b>Medium:</b> 10%</li>
+        <li><b>Large:</b> 5%</li>
       </ul>
-      <p>Same chances apply when a baby deer grows up.</p>
-<img src="https://github.com/user-attachments/assets/d32eeec6-2355-4204-b4b0-2a2e07199dba" width="200" style="display: block; margin: 10px auto;">
       <h2>Variants</h2>
       <h4>Spawn Chances</h4>
       <ul>
@@ -23,6 +19,7 @@
         <li><b>Albino:</b> 5%</li>
       </ul>
       <h2>Breeding</h2>
+      <p>Deer can be bred using <b>Wheat</b>. They can only breed if one has antlers and the other does not.</p>
       <ul>
         <li><b>Brown Parents:</b> 1% chance for Albino offspring</li>
         <li><b>One Albino Parent:</b> 25% chance for Albino offspring</li>
