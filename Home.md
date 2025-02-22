@@ -1,6 +1,6 @@
 ![minecraft_title](https://github.com/user-attachments/assets/2ba5c93f-0e5f-47aa-944c-875001736ef4)
 
-![main](https://github.com/user-attachments/assets/4fc1e0b8-39e6-46e8-9e79-398807dc7cd9)
+![MAIN_MOD_RENDER](https://github.com/user-attachments/assets/d304b4d3-4206-4768-a673-8ba6d4b03dfe)
 
 
 ***
