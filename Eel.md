@@ -16,7 +16,7 @@
       </ul>
     </td>
     <td style="width: 300px; vertical-align: top; padding-left: 20px;">
-      <img src="https://github.com/user-attachments/assets/44541bba-6ddd-4a6f-8d41-0a299f5e992a" width="500" style="display: block; margin: 0 auto;">
+      <img src="https://github.com/user-attachments/assets/44541bba-6ddd-4a6f-8d41-0a299f5e992a" width="700" style="display: block; margin: 0 auto;">
       <hr style="margin-top: 10px;">
       <div style="text-align: center;"><b>Health:</b> 20 <b>(</b>10 ❤️<b>)</b></div>
     </td>
