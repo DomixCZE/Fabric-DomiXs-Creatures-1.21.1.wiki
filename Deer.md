@@ -3,7 +3,7 @@
     <td style="vertical-align: top;">
       <h2>Deer</h2>
       <p>Deer are <b>Passive Entities</b> that spawn in the <b>Taiga Biome</b>.</p>
-      <p>Deer will flee from nearby players and wolves.</p>
+      <p>Deer will flee from nearby players, wolves, polar bears and tigers.</p>
       <h2>Breeding</h2>
       <p>Deer can be bred using <b>Wheat</b>. They can only breed if one has antlers and the other does not.</p>
       <h2>Antlers</h2>
