@@ -2,7 +2,7 @@
   <tr>
     <td style="vertical-align: top;">
       <h2>Crocodile</h2>
-      <p>Crocodiles are <b>Hostile</b> creatures that spawn in the <b>Mangrove Swamp</b> biome.</p>
+      <p>Crocodiles are <b>Hostile</b> creatures that spawn in the <b>Mangrove Swamp</b> & <b>Savanna</b> biomes.</p>
       <p>They <b>cannot be tamed</b>, but they will <b>ignore the player</b> if the player is <b>sneaking</b>.</p>
       <h2>Breeding</h2>
       <p>Crocodiles can be bred using <b>Porkchop</b> or <b>Beef</b>. When bred, one of the crocodiles will lay <b>1-3 eggs</b>. Eggs can only be laid on these blocks: <b>clay</b>, <b>moss</b>, <b>mud</b>, <b>grass</b>.</p>
