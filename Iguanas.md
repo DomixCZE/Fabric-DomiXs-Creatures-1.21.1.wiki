@@ -2,7 +2,7 @@
   <tr>
     <td style="vertical-align: top;">
       <h2>Iguanas</h2>
-      <p>Iguanas are **Tameable Passive creatures** that spawn in the <b>Jungle</b> biome.</p>
+      <p>Iguanas are <b>Tameable Passive creatures</b> that spawn in the <b>Jungle</b> biome.</p>
       <h2>Taming & Breeding</h2>
       <p>The iguana can be tamed with <b>Jungle Leaves</b> and bred with <b>Apples</b>. When tamed, the iguana can be commanded to sit using a stick or it can be equipped on the player's shoulder by right-clicking with an empty hand.</p>
       <h2>Variants</h2>
