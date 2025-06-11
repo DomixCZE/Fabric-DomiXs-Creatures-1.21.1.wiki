@@ -11,7 +11,7 @@
       <h2>Drops</h2>
       <ul>
         <li>Mud Blossom Seed (always)</li>
-        <li>Shaman's Mask (5% chance)</li>
+        <li>Shaman's Mask (5% chance) (currently only cosmetic)</li>
       </ul>
     </td>
     <td style="width: 300px; vertical-align: top; padding-left: 20px;">
