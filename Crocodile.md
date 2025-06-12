@@ -9,7 +9,7 @@
       <h2>Overgrown Crocodiles</h2>
       <p>If a crocodile spends <b>1000-1200 ticks</b> (50-60 seconds) in water, it will become <b>overgrown</b>. Overgrown crocodiles can be <b>sheared</b>. This will drop <b>1-5 Moss Carpets</b> and has a <b>50%</b> chance to drop <b>1-3 Crocodile Scales</b>. If the player shears an overgrown <b>Albino Crocodile</b>, it has a <b>50%</b> chance to drop <b>1-3 Albino Crocodile Scales</b>.</p>
       <h2>Drops and Crafting</h2>
-      <p>When a crocodile is killed, it will drop its <b>tooth</b>. Two teeth can be combined with <b>1 Leather</b> to make the <b>Adventurer's Hat</b> (cosmetic).</p>
+      <p>When a crocodile is killed, it will drop its <b>tooth</b>. 2 teeth can be combined with <b>1 Leather</b> to make the <b>Adventurer's Hat</b> (cosmetic).</p>
       <img src="https://github.com/user-attachments/assets/174ffdca-6e35-4edd-a965-ae2011be79f7" width="200" style="display: block; margin: 10px auto;">
       <h2>Variants</h2>
       <h4>Spawn Chances</h4>
