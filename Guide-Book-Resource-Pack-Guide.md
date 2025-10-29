@@ -3,9 +3,9 @@
 ### 📂 Base Folder Structure for Resource Packs
 In this guide, we’ll use the namespace `my_pack`. <br>
 `My Pack` is the root (main folder) of the resource pack. <br><br>
-(It’s recommended to change both the namespace and the root folder name to your own.
-Namespace must be lowercase and use underscores `_` instead of empty spaces,
-while the root folder name can use uppercase, lowercase, and empty spaces.)
+(_I recommended to change both the namespace and the root folder name to your own.
+Namespace name must be lowercase and use underscores `_` instead of empty spaces,
+while the root folder name can use uppercase, lowercase, and empty spaces._)
 ```
 My Pack
 ├── pack.mcmeta
@@ -217,16 +217,16 @@ My Pack
 * Your actual image file (the `.png`) can be any resolution you want - even something large like `500×500`.
 However, the `width` and `height` values you define in your entry JSON determine how big it appears inside the book.
 For best results, keep those display sizes between `16×16` and `96×96` for square images. If your image isn’t square, something like `24×48` or `24×64` also works well.<br>
-(I recommend keeping the width/height values in your JSON as multiples of 8 (16, 24, 32, etc.)<br><br>
+(_I recommend keeping the width/height values in your JSON as multiples of 8 - 16, 24, 32, etc._)<br><br>
 * To give your pack an icon, include a `pack.png` file in the root of your pack.<br><br>
 * When making the mcmeta file, make sure the file ends with `.mcmeta` not `.txt` / correct `pack.mcmeta` / incorrect `pack.mcmeta.txt`<br><br>
 * Both items and blocks are supported by `"type": "item"` since it uses the item model of the block.<br><br>
 * Use `""` inside `text_content` for blank lines.<br><br>
-* The book also supports <a href="https://minecraft.wiki/w/Formatting_codes" target="_blank" rel="noopener noreferrer">formatting</a> via legacy § codes in your language files. (§ codes are deprecated by Mojang and will be changed in the future but for now they work fine with the book)<br><br>
+* The book also supports <a href="https://minecraft.wiki/w/Formatting_codes" target="_blank" rel="noopener noreferrer">formatting</a> via legacy § codes in your language files. (_§ codes are deprecated by Mojang and will be changed in the future but for now they work fine with the book_)<br><br>
 * If you are not sure about something i recommend looking at the mod's repository to see how i've done it. (_or ask in the discord :)_)<br><br><br>
 
 ---
-That’s it! \
-Just drop your JSON files into `assets/my_pack/guide_entries/` inside a resource pack, and they’ll appear in-game. (of course you also need to have the mod installed)\
+That’s it! <br>
+Just drop your JSON files into `assets/my_pack/guide_entries/` inside a resource pack, and they’ll appear in-game. (_of course you also need to have the mod installed_)
 
 _If you do decide to make a resource pack or an addon for the mod, feel free to message me on <a href="https://discord.gg/3Cx2NHdpef" target="_blank" rel="noopener noreferrer">Discord</a> — I’d love to see what you make :)_
