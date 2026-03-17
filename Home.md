@@ -1,6 +1,6 @@
 # Vanilla Setup
 
-### $${\color{red}This\space tutorial\space only\space works\space for\space Domix's\space Creatures\space 1.7.0\space -\space 1.10.1}$$
+$${\color{red}This\space tutorial\space only\space works\space for\space Domix's\space Creatures\space 1.7.0\space -\space 1.10.1}$$
 
 ### 📂 Base Folder Structure for Resource Packs
 In this guide, we’ll use the namespace `my_pack`. <br>
